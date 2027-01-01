@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.zayron.visual.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["ZoomMixin", "SwingMixin", "HandMixin", "TotemMixin"],
+  "injectors": { "defaultRequire": 0 }
+}

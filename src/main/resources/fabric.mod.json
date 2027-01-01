@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "zayronvisual",
+  "version": "1.0.0",
+  "name": "Zayron Visual",
+  "description": "Client visivo per Minecraft: HUD, animazioni e particelle.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.zayron.visual.Zayron"] },
+  "mixins": ["zayronvisual.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*" }
+}
